@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "terrainpainter",
+  "version": "${version}",
+  "name": "Terrain Painter",
+  "description": "Paint terrain in-game and generate a world from it.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.terrainpainter.TerrainPainterMod"],
+    "client": ["dev.terrainpainter.client.TerrainPainterClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
